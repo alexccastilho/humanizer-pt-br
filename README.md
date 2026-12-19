@@ -1,5 +1,7 @@
 # Humanizer pt-BR
 
+**Português** · [English](README.en.md) · [Español](README.es.md)
+
 Skill para Claude que tira o jeito de IA de textos em Português do Brasil. Ela remove travessões usados como aparte, clichês ("vale ressaltar", "alavancar", "um verdadeiro marco"), fórmulas como "não é X, é Y" e enchimento em geral, e reescreve com voz natural sem mudar o conteúdo. Funciona no **Claude Code** e no **claude.ai**.
 
 Criada e mantida por **Alex Camacho Castilho**.
@@ -63,11 +65,28 @@ Para gerar o ZIP a partir do código: `python scripts/build_zip.py` (saída em `
 
 ## Como usar
 
+1. [Instale a skill](#instalação) e abra uma sessão nova.
+2. Peça com suas palavras e cole o texto. Não é preciso citar o nome da skill.
+3. Copie a resposta: ela traz só o texto reescrito. Se a linha `Falta fonte:` aparecer no fim, aquele trecho cita "especialistas" ou "estudos" sem dizer quais. Inclua a fonte ou corte a afirmação.
+
 A skill é acionada sozinha quando você pede para humanizar um texto, tirar o jeito de IA, deixar mais natural ou adaptar para um canal. Também reconhece queixas como "parece ChatGPT", "tá muito formal" ou "não tá com a minha cara".
 
-```
-Humaniza esse post pro LinkedIn: <texto>
-```
+### Exemplos de pedido
+
+| Você quer | Escreva |
+|---|---|
+| Reescrever um texto | `Humaniza esse texto: <texto>` |
+| Adaptar para um canal | `Humaniza esse post pro LinkedIn: <texto>` |
+| Mudar o tom | `[FORMAL] Humaniza este e-mail: <texto>` |
+| Só saber o que soa como IA, sem reescrever | `O que tem de IA neste texto? <texto>` |
+| Ver os padrões encontrados e o texto reescrito | `[DEBUG] Humaniza: <texto>` |
+| Editar um arquivo (Claude Code) | `Humaniza o arquivo docs/post.md` |
+
+No Claude Code, o arquivo é editado no lugar. Guarde uma cópia ou use Git se quiser comparar depois.
+
+### Se ela não for acionada
+
+Chame pelo nome. No Claude Code, digite `/humanizer-pt-br:humanizer-pt-br` (plugin) ou `/humanizer-pt-br` (instalação manual), seguido do texto. No claude.ai, escreva "use a skill humanizer-pt-br" no pedido e confira se ela está ativada em Customize > Skills.
 
 ### Tags de controle
 
@@ -123,6 +142,9 @@ A skill reduz marcas de escrita de IA. Ela não garante nota em nenhum detector 
 skills/
   humanizer-pt-br/
     SKILL.md            a skill
+README.md               documentação em português
+README.en.md            documentação em inglês
+README.es.md            documentação em espanhol
 docs/
   ANALISE.md            análise que originou a v2.0.0
 evals/                  benchmark, checador determinístico e resultados por versão
