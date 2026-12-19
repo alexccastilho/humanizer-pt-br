@@ -2,6 +2,14 @@
 
 Todas as mudanças relevantes desta skill. O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o versionamento segue o [SemVer](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+A skill (`SKILL.md`) não mudou.
+
+### Adicionado
+- **Documentação em inglês e espanhol:** `README.en.md` e `README.es.md`, com a mesma estrutura do `README.md`.
+- **Guia de uso ampliado nos três idiomas:** passo a passo, exemplos de pedido e o que fazer se a skill não for acionada.
+
 ## [3.0.1] - 2026-11-27
 
 A skill (`SKILL.md`) não mudou. Esta versão corrige a bancada de medição, o pacote e a documentação, depois de uma auditoria externa. O resultado da reserva foi recalculado sobre as mesmas 544 execuções e os mesmos julgamentos, sem chamar modelo: a candidata que virou a v3.0.0 continua com 3 falhas em 134 reescritas, e todos os critérios de decisão dão o mesmo resultado. Os outros braços ganharam falhas que o checador antigo deixava passar: sem skill, de 58 para 59; prompt mínimo, de 7 para 10; v2.0, de 2 para 4. A maioria é mais de um "!" por bloco em mensagem de WhatsApp.
